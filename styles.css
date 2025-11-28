@@ -1,0 +1,966 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --color-bg: #f8f5f0;
+  --color-bg-light: #faf8f5;
+  --color-primary: #b8860b;
+  --color-text: #2d2a26;
+  --color-text-muted: #6b6560;
+  --color-border: #e5e0d8;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  line-height: 1.6;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.25rem 4rem;
+  background-color: var(--color-bg);
+  border-bottom: 1px solid var(--color-border);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: "Playfair Display", serif;
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--color-text);
+  text-decoration: none;
+}
+
+.logo svg {
+  width: 24px;
+  height: 24px;
+  color: var(--color-primary);
+}
+
+nav {
+  display: flex;
+  gap: 2rem;
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--color-text-muted);
+  font-size: 0.9rem;
+  font-weight: 400;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: var(--color-text);
+}
+
+.btn-explorar {
+  background-color: var(--color-text);
+  color: white;
+  padding: 0.6rem 1.25rem;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 0.875rem;
+  font-weight: 500;
+  transition: background-color 0.3s;
+}
+
+.btn-explorar:hover {
+  background-color: #1a1815;
+}
+
+/* Hero Section */
+.hero {
+  text-align: center;
+  padding: 5rem 2rem 6rem;
+  background-color: var(--color-bg);
+}
+
+.hero-subtitle {
+  color: var(--color-primary);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  margin-bottom: 1.5rem;
+}
+
+.hero h1 {
+  font-family: "Playfair Display", serif;
+  font-size: 3.5rem;
+  font-weight: 400;
+  line-height: 1.2;
+  margin-bottom: 1.5rem;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.hero h1 em {
+  font-style: italic;
+}
+
+.hero p {
+  color: var(--color-text-muted);
+  font-size: 1.05rem;
+  max-width: 550px;
+  margin: 0 auto 2.5rem;
+  line-height: 1.7;
+}
+
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  align-items: center;
+}
+
+.btn-primary {
+  background-color: var(--color-text);
+  color: white;
+  padding: 0.875rem 1.75rem;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: background-color 0.3s;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.btn-primary:hover {
+  background-color: #1a1815;
+}
+
+.btn-secondary {
+  background-color: white;
+  color: var(--color-text);
+  padding: 0.875rem 1.75rem;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 500;
+  border: 1px solid var(--color-border);
+  transition: background-color 0.3s;
+}
+
+.btn-secondary:hover {
+  background-color: var(--color-bg-light);
+}
+
+/* Épocas Section */
+.epocas {
+  padding: 5rem 4rem;
+  background-color: var(--color-bg-light);
+}
+
+.epocas-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.epocas-header span {
+  color: var(--color-primary);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.epocas-header h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 2.5rem;
+  font-weight: 400;
+  margin-top: 1rem;
+}
+
+.epocas-header h2 em {
+  font-style: italic;
+}
+
+.epocas-content {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 2rem;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.epocas-tabs {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.epoca-tab {
+  padding: 1rem 1.25rem;
+  border: none;
+  background: transparent;
+  text-align: left;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: all 0.3s;
+  border-left: 3px solid transparent;
+}
+
+.epoca-tab:hover {
+  background-color: rgba(184, 134, 11, 0.05);
+}
+
+.epoca-tab.active {
+  background-color: white;
+  border-left-color: var(--color-primary);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.epoca-tab h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 1rem;
+  font-weight: 500;
+  margin-bottom: 0.25rem;
+}
+
+.epoca-tab span {
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+}
+
+.epoca-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+.epoca-image {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+}
+
+.epoca-image-container {
+  position: relative;
+}
+
+.epoca-image-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 2rem;
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.6));
+  color: white;
+}
+
+.epoca-image-overlay span {
+  font-size: 0.7rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  opacity: 0.9;
+}
+
+.epoca-image-overlay h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 1.75rem;
+  font-weight: 500;
+  margin-top: 0.5rem;
+}
+
+.epoca-info {
+  padding: 1.5rem 2rem 2rem;
+}
+
+.epoca-info p {
+  color: var(--color-text-muted);
+  font-size: 0.95rem;
+  line-height: 1.7;
+  margin-bottom: 1.25rem;
+}
+
+.autores-label {
+  color: var(--color-primary);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  margin-bottom: 0.75rem;
+}
+
+.autores-tags {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.autor-tag {
+  background-color: var(--color-bg);
+  padding: 0.4rem 0.9rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+}
+
+/* Obras Section */
+.obras {
+  padding: 5rem 4rem;
+  background-color: var(--color-bg);
+}
+
+.obras-header {
+  margin-bottom: 3rem;
+}
+
+.obras-header span {
+  color: var(--color-primary);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.obras-header h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 2.5rem;
+  font-weight: 400;
+  margin-top: 1rem;
+}
+
+.obras-header h2 em {
+  font-style: italic;
+}
+
+.obras-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  max-width: 1100px;
+}
+
+.obra-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.obra-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.obra-image {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.obra-content {
+  padding: 1.5rem;
+}
+
+.obra-epoca {
+  font-size: 0.7rem;
+  color: var(--color-primary);
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 0.5rem;
+}
+
+.obra-content h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 1.25rem;
+  font-weight: 500;
+  margin-bottom: 0.25rem;
+}
+
+.obra-autor {
+  color: var(--color-text-muted);
+  font-size: 0.85rem;
+  margin-bottom: 0.75rem;
+}
+
+.obra-content p {
+  color: var(--color-text-muted);
+  font-size: 0.875rem;
+  line-height: 1.6;
+}
+
+/* Footer */
+footer {
+  background-color: var(--color-text);
+  color: white;
+  padding: 4rem;
+}
+
+.footer-content {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 3rem;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.footer-brand h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 1.25rem;
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.footer-brand p {
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 0.9rem;
+  line-height: 1.7;
+}
+
+.footer-links h4 {
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.footer-links ul {
+  list-style: none;
+}
+
+.footer-links li {
+  margin-bottom: 0.5rem;
+}
+
+.footer-links a {
+  color: rgba(255, 255, 255, 0.6);
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: color 0.3s;
+}
+
+.footer-links a:hover {
+  color: white;
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  margin-top: 3rem;
+  padding-top: 2rem;
+  text-align: center;
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 0.85rem;
+  max-width: 1100px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  header {
+    padding: 1rem 1.5rem;
+  }
+
+  nav {
+    display: none;
+  }
+
+  .hero h1 {
+    font-size: 2.5rem;
+  }
+
+  .epocas {
+    padding: 3rem 1.5rem;
+  }
+
+  .epocas-content {
+    grid-template-columns: 1fr;
+  }
+
+  .epocas-tabs {
+    flex-direction: row;
+    overflow-x: auto;
+  }
+
+  .obras {
+    padding: 3rem 1.5rem;
+  }
+
+  .obras-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-content {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  footer {
+    padding: 3rem 1.5rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero-buttons {
+    flex-direction: column;
+  }
+
+  .footer-content {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Nuevos estilos para las secciones de literatura completas */
+
+/* Secciones de Literatura */
+.seccion-literatura {
+  padding: 0;
+}
+
+.literatura-hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 500px;
+  background-color: var(--color-bg-light);
+}
+
+.literatura-hero-alt {
+  background-color: var(--color-bg);
+}
+
+.literatura-hero-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 4rem;
+}
+
+.literatura-subtitle {
+  color: var(--color-primary);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+
+.literatura-hero-content h1 {
+  font-family: "Playfair Display", serif;
+  font-size: 3rem;
+  font-weight: 400;
+  margin-bottom: 1.5rem;
+  line-height: 1.2;
+}
+
+.literatura-hero-content p {
+  color: var(--color-text-muted);
+  font-size: 1.1rem;
+  line-height: 1.7;
+  max-width: 450px;
+}
+
+.literatura-hero-image {
+  overflow: hidden;
+}
+
+.literatura-hero-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.literatura-contenido {
+  padding: 5rem 4rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.literatura-historia {
+  margin-bottom: 4rem;
+}
+
+.literatura-historia h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  color: var(--color-text);
+}
+
+.literatura-historia h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 1.5rem;
+  margin-top: 2.5rem;
+  margin-bottom: 1rem;
+  color: var(--color-text);
+}
+
+.literatura-historia p {
+  color: var(--color-text-muted);
+  font-size: 1rem;
+  line-height: 1.8;
+  margin-bottom: 1.25rem;
+}
+
+.literatura-historia strong {
+  color: var(--color-text);
+}
+
+.literatura-historia em {
+  color: var(--color-primary);
+  font-style: italic;
+}
+
+.generos-lista {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.generos-lista li {
+  background: var(--color-bg-light);
+  padding: 1rem 1.25rem;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  color: var(--color-text-muted);
+  border-left: 3px solid var(--color-primary);
+}
+
+.generos-lista li strong {
+  color: var(--color-text);
+  display: block;
+  margin-bottom: 0.25rem;
+}
+
+.literatura-autores h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  color: var(--color-text);
+}
+
+.autores-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.autor-card {
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
+  transition: transform 0.3s, box-shadow 0.3s;
+  border: 1px solid var(--color-border);
+}
+
+.autor-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.autor-avatar {
+  width: 60px;
+  height: 60px;
+  background: linear-gradient(135deg, var(--color-primary), #d4a843);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Playfair Display", serif;
+  font-size: 1.5rem;
+  color: white;
+  margin-bottom: 1.25rem;
+}
+
+.autor-card h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 1.25rem;
+  margin-bottom: 0.25rem;
+}
+
+.autor-epoca {
+  color: var(--color-primary);
+  font-size: 0.8rem;
+  font-weight: 500;
+  display: block;
+  margin-bottom: 1rem;
+}
+
+.autor-card > p {
+  color: var(--color-text-muted);
+  font-size: 0.9rem;
+  line-height: 1.6;
+  margin-bottom: 1.25rem;
+}
+
+.autor-obras {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.autor-obras span {
+  background: var(--color-bg);
+  padding: 0.35rem 0.75rem;
+  border-radius: 15px;
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+}
+
+/* Sección de Autores Principal */
+.seccion-autores {
+  padding: 5rem 4rem;
+  background-color: var(--color-bg);
+}
+
+.autores-hero {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.autores-subtitle {
+  color: var(--color-primary);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.autores-hero h1 {
+  font-family: "Playfair Display", serif;
+  font-size: 3rem;
+  font-weight: 400;
+  margin: 1rem 0;
+}
+
+.autores-hero p {
+  color: var(--color-text-muted);
+  font-size: 1.1rem;
+  max-width: 550px;
+  margin: 0 auto;
+}
+
+.autores-filtros {
+  display: flex;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-bottom: 3rem;
+  flex-wrap: wrap;
+}
+
+.filtro-btn {
+  padding: 0.75rem 1.5rem;
+  border: 1px solid var(--color-border);
+  background: white;
+  border-radius: 25px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.3s;
+  color: var(--color-text-muted);
+}
+
+.filtro-btn:hover {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+.filtro-btn.active {
+  background: var(--color-text);
+  color: white;
+  border-color: var(--color-text);
+}
+
+.autores-galeria {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.autor-galeria-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
+  transition: transform 0.3s, box-shadow 0.3s;
+  border: 1px solid var(--color-border);
+}
+
+.autor-galeria-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.autor-galeria-header {
+  background: linear-gradient(135deg, var(--color-primary), #d4a843);
+  padding: 2rem;
+  text-align: center;
+}
+
+.autor-galeria-header .autor-inicial {
+  width: 70px;
+  height: 70px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Playfair Display", serif;
+  font-size: 2rem;
+  color: white;
+  margin: 0 auto 1rem;
+}
+
+.autor-galeria-header h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 1.25rem;
+  color: white;
+  margin-bottom: 0.25rem;
+}
+
+.autor-galeria-header span {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 0.8rem;
+}
+
+.autor-galeria-body {
+  padding: 1.5rem;
+}
+
+.autor-galeria-epoca {
+  display: inline-block;
+  background: var(--color-bg);
+  padding: 0.3rem 0.75rem;
+  border-radius: 15px;
+  font-size: 0.7rem;
+  color: var(--color-primary);
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.75rem;
+}
+
+.autor-galeria-body p {
+  color: var(--color-text-muted);
+  font-size: 0.85rem;
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+.autor-galeria-obras {
+  border-top: 1px solid var(--color-border);
+  padding-top: 1rem;
+}
+
+.autor-galeria-obras h4 {
+  font-size: 0.7rem;
+  color: var(--color-primary);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: 0.5rem;
+}
+
+.autor-galeria-obras ul {
+  list-style: none;
+}
+
+.autor-galeria-obras li {
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+  padding: 0.25rem 0;
+}
+
+/* Smooth scroll */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Responsive para nuevas secciones */
+@media (max-width: 1100px) {
+  .autores-galeria {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 900px) {
+  .literatura-hero {
+    grid-template-columns: 1fr;
+    min-height: auto;
+  }
+
+  .literatura-hero-content {
+    padding: 3rem 1.5rem;
+    order: 2;
+  }
+
+  .literatura-hero-image {
+    order: 1;
+    height: 300px;
+  }
+
+  .literatura-contenido {
+    padding: 3rem 1.5rem;
+  }
+
+  .generos-lista {
+    grid-template-columns: 1fr;
+  }
+
+  .autores-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .autores-galeria {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .seccion-autores {
+    padding: 3rem 1.5rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .autores-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .autores-galeria {
+    grid-template-columns: 1fr;
+  }
+
+  .literatura-hero-content h1 {
+    font-size: 2.25rem;
+  }
+
+  .autores-hero h1 {
+    font-size: 2.25rem;
+  }
+
+  .autores-filtros {
+    gap: 0.5rem;
+  }
+
+  .filtro-btn {
+    padding: 0.6rem 1rem;
+    font-size: 0.8rem;
+  }
+}

@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Letras Eternas - Un Viaje Literario</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <a href="#inicio" class="logo">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25" />
+            </svg>
+            Letras Eternas
+        </a>
+        <!-- Enlaces funcionales con navegación a secciones -->
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#literatura-griega">Literatura Griega</a>
+            <a href="#renacimiento">Renacimiento</a>
+            <a href="#modernismo">Modernismo</a>
+            <a href="#autores">Autores</a>
+        </nav>
+        <a href="#epocas" class="btn-explorar">Explorar</a>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+        <span class="hero-subtitle">Un viaje literario</span>
+        <h1>La palabra escrita<br><em>trasciende el tiempo</em></h1>
+        <p>Desde los cantos homéricos hasta las vanguardias del siglo XX, descubre las obras que han moldeado el pensamiento de la humanidad.</p>
+        <div class="hero-buttons">
+            <a href="#epocas" class="btn-primary">
+                Comenzar el viaje
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M19 14l-7 7m0 0l-7-7m7 7V3" />
+                </svg>
+            </a>
+            <a href="#autores" class="btn-secondary">Conocer autores</a>
+        </div>
+    </section>
+
+    <!-- Épocas Section -->
+    <section class="epocas" id="epocas">
+        <div class="epocas-header">
+            <span>Explora las épocas</span>
+            <h2>Tres eras que definieron<br><em>la literatura universal</em></h2>
+        </div>
+        <div class="epocas-content">
+            <div class="epocas-tabs">
+                <button class="epoca-tab active" onclick="cambiarEpoca(0)">
+                    <h3>Literatura Griega</h3>
+                    <span>Siglo VIII a.C. - Siglo IV a.C.</span>
+                </button>
+                <button class="epoca-tab" onclick="cambiarEpoca(1)">
+                    <h3>Literatura Renacentista</h3>
+                    <span>Siglo XIV - Siglo XVII</span>
+                </button>
+                <button class="epoca-tab" onclick="cambiarEpoca(2)">
+                    <h3>Literatura Moderna</h3>
+                    <span>1900 - 1950</span>
+                </button>
+            </div>
+            <div class="epoca-card">
+                <div class="epoca-image-container">
+                    <img id="epoca-img" class="epoca-image" src="https://images.unsplash.com/photo-1555993539-1732b0258235?w=800&q=80" alt="Columnas griegas">
+                    <div class="epoca-image-overlay">
+                        <span id="epoca-periodo">Siglo VIII a.C. - Siglo IV a.C.</span>
+                        <h3 id="epoca-titulo">Literatura Griega</h3>
+                    </div>
+                </div>
+                <div class="epoca-info">
+                    <p id="epoca-desc">La cuna de la literatura occidental. Épicas inmortales, tragedias que exploran la condición humana y filosofía que sigue iluminando el pensamiento contemporáneo.</p>
+                    <div class="autores-label">Autores destacados</div>
+                    <div class="autores-tags" id="autores-tags">
+                        <span class="autor-tag">Homero</span>
+                        <span class="autor-tag">Sófocles</span>
+                        <span class="autor-tag">Eurípides</span>
+                        <span class="autor-tag">Platón</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nueva sección completa de Literatura Griega -->
+    <section class="seccion-literatura" id="literatura-griega">
+        <div class="literatura-hero">
+            <div class="literatura-hero-content">
+                <span class="literatura-subtitle">Siglo VIII a.C. - Siglo IV a.C.</span>
+                <h1>Literatura Griega</h1>
+                <p>La cuna de la civilización occidental y el nacimiento de los géneros literarios que conocemos hoy.</p>
+            </div>
+            <div class="literatura-hero-image">
+                <img src="https://images.unsplash.com/photo-1555993539-1732b0258235?w=800&q=80" alt="Columnas griegas antiguas">
+            </div>
+        </div>
+
+        <div class="literatura-contenido">
+            <div class="literatura-historia">
+                <h2>Orígenes e Historia</h2>
+                <p>La literatura griega antigua representa el fundamento de toda la tradición literaria occidental. Sus orígenes se remontan a la tradición oral, con los aedos y rapsodas que recitaban historias de dioses y héroes en las cortes y plazas públicas.</p>
+                <p>El período arcaico (siglos VIII-VI a.C.) vio el nacimiento de la épica con Homero y Hesíodo. La épica homérica, con la <strong>Ilíada</strong> y la <strong>Odisea</strong>, estableció los arquetipos narrativos que perduran hasta hoy: el viaje del héroe, la guerra, el regreso al hogar.</p>
+                <p>El período clásico (siglos V-IV a.C.) fue la edad dorada de Atenas, donde floreció el teatro. La tragedia griega, representada en festivales como las Dionisias, exploraba los conflictos entre el destino, los dioses y la voluntad humana. La comedia, especialmente con Aristófanes, ofrecía crítica social y política.</p>
+                <p>La filosofía alcanzó su apogeo con Sócrates, Platón y Aristóteles, cuyos diálogos y tratados sentaron las bases del pensamiento occidental en ética, política, metafísica y poética.</p>
+                
+                <h3>Géneros Principales</h3>
+                <ul class="generos-lista">
+                    <li><strong>Épica:</strong> Poemas narrativos extensos sobre hazañas heroicas</li>
+                    <li><strong>Tragedia:</strong> Drama que explora el sufrimiento humano y el destino</li>
+                    <li><strong>Comedia:</strong> Sátira social y política con humor</li>
+                    <li><strong>Lírica:</strong> Poesía personal y emotiva</li>
+                    <li><strong>Historia:</strong> Narrativa de eventos reales con Heródoto y Tucídides</li>
+                    <li><strong>Filosofía:</strong> Diálogos y tratados sobre la naturaleza de la realidad</li>
+                </ul>
+            </div>
+
+            <div class="literatura-autores">
+                <h2>Autores Destacados</h2>
+                <div class="autores-grid">
+                    <div class="autor-card">
+                        <div class="autor-avatar">H</div>
+                        <h3>Homero</h3>
+                        <span class="autor-epoca">Siglo VIII a.C.</span>
+                        <p>Poeta épico legendario, autor de la Ilíada y la Odisea. Su existencia histórica es debatida, pero su influencia es incuestionable. Estableció los fundamentos de la narrativa occidental.</p>
+                        <div class="autor-obras">
+                            <span>La Ilíada</span>
+                            <span>La Odisea</span>
+                        </div>
+                    </div>
+                    <div class="autor-card">
+                        <div class="autor-avatar">S</div>
+                        <h3>Sófocles</h3>
+                        <span class="autor-epoca">496 - 406 a.C.</span>
+                        <p>Maestro de la tragedia ateniense. Introdujo el tercer actor y revolucionó la escenografía. Sus obras exploran el conflicto entre el deber moral y las leyes del estado.</p>
+                        <div class="autor-obras">
+                            <span>Edipo Rey</span>
+                            <span>Antígona</span>
+                            <span>Electra</span>
+                        </div>
+                    </div>
+                    <div class="autor-card">
+                        <div class="autor-avatar">E</div>
+                        <h3>Eurípides</h3>
+                        <span class="autor-epoca">480 - 406 a.C.</span>
+                        <p>El más moderno de los trágicos griegos. Sus personajes son psicológicamente complejos, especialmente sus protagonistas femeninas. Cuestionó las convenciones sociales de su época.</p>
+                        <div class="autor-obras">
+                            <span>Medea</span>
+                            <span>Las Bacantes</span>
+                            <span>Hipólito</span>
+                        </div>
+                    </div>
+                    <div class="autor-card">
+                        <div class="autor-avatar">P</div>
+                        <h3>Platón</h3>
+                        <span class="autor-epoca">427 - 347 a.C.</span>
+                        <p>Filósofo fundador de la Academia de Atenas. Sus diálogos, protagonizados por Sócrates, exploran la justicia, la belleza, la verdad y el conocimiento con maestría literaria.</p>
+                        <div class="autor-obras">
+                            <span>La República</span>
+                            <span>El Banquete</span>
+                            <span>Fedón</span>
+                        </div>
+                    </div>
+                    <div class="autor-card">
+                        <div class="autor-avatar">A</div>
+                        <h3>Aristófanes</h3>
+                        <span class="autor-epoca">446 - 386 a.C.</span>
+                        <p>El mayor comediógrafo de la antigüedad. Sus obras son sátiras brillantes de la política y sociedad ateniense, llenas de ingenio, obscenidad y crítica mordaz.</p>
+                        <div class="autor-obras">
+                            <span>Las Nubes</span>
+                            <span>Lisístrata</span>
+                            <span>Las Ranas</span>
+                        </div>
+                    </div>
+                    <div class="autor-card">
+                        <div class="autor-avatar">E</div>
+                        <h3>Esquilo</h3>
+                        <span class="autor-epoca">525 - 456 a.C.</span>
+                        <p>Padre de la tragedia griega. Introdujo el segundo actor y redujo el papel del coro. Sus obras tratan temas de justicia divina y el destino inexorable.</p>
+                        <div class="autor-obras">
+                            <span>La Orestíada</span>
+                            <span>Prometeo Encadenado</span>
+                            <span>Los Persas</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nueva sección completa del Renacimiento -->
+    <section class="seccion-literatura" id="renacimiento">
+        <div class="literatura-hero literatura-hero-alt">
+            <div class="literatura-hero-content">
+                <span class="literatura-subtitle">Siglo XIV - Siglo XVII</span>
+                <h1>Literatura Renacentista</h1>
+                <p>El renacer del humanismo, la redescubierta de los clásicos y el florecimiento del genio individual.</p>
+            </div>
+            <div class="literatura-hero-image">
+                <img src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=800&q=80" alt="Libros antiguos renacentistas">
+            </div>
+        </div>
+
+        <div class="literatura-contenido">
+            <div class="literatura-historia">
+                <h2>Orígenes e Historia</h2>
+                <p>El Renacimiento literario nació en Italia en el siglo XIV, impulsado por el redescubrimiento de los textos clásicos grecorromanos. Florencia se convirtió en el epicentro de este movimiento cultural que transformaría Europa.</p>
+                <p>El <strong>Humanismo</strong> fue el motor intelectual del Renacimiento. Los humanistas creían en la dignidad del ser humano y en el valor del estudio de las letras clásicas. Petrarca, considerado el padre del Humanismo, popularizó el soneto y estableció el modelo de poeta-erudito.</p>
+                <p>En España, el Siglo de Oro (1492-1681) produjo una explosión literaria sin precedentes. La novela picaresca nació con <em>El Lazarillo de Tormes</em>, mientras que Cervantes revolucionó la narrativa con <strong>Don Quijote</strong>, considerada la primera novela moderna.</p>
+                <p>En Inglaterra, el teatro isabelino alcanzó cumbres insuperadas con Shakespeare, cuyas obras exploran la totalidad de la experiencia humana: amor, poder, celos, ambición y mortalidad.</p>
+                
+                <h3>Características Principales</h3>
+                <ul class="generos-lista">
+                    <li><strong>Antropocentrismo:</strong> El ser humano como medida de todas las cosas</li>
+                    <li><strong>Imitación de los clásicos:</strong> Recuperación de formas y temas grecorromanos</li>
+                    <li><strong>Individualismo:</strong> Celebración del genio personal y la originalidad</li>
+                    <li><strong>Naturalismo:</strong> Observación directa de la naturaleza y la vida</li>
+                    <li><strong>Racionalismo:</strong> Confianza en la razón humana</li>
+                    <li><strong>Amor cortés:</strong> Idealización del amor y la belleza femenina</li>
+                </ul>
+            </div>
+
+            <div class="literatura-autores">
+                <h2>Autores Destacados</h2>
+                <div class="autores-grid">
+                    <div class="autor-card">
+                        <div class="autor-avatar">D</div>
+                        <h3>Dante Alighieri</h3>
+                        <span class="autor-epoca">1265 - 1321</span>
+                        <p>Padre de la lengua italiana y precursor del Renacimiento. Su Divina Comedia es una obra maestra que sintetiza el saber medieval y anticipa el humanismo.</p>
+                        <div class="autor-obras">
+                            <span>La Divina Comedia</span>
+                            <span>Vita Nuova</span>
+                            <span>Convivio</span>
+                        </div>
+                    </div>
+                    <div class="autor-card">
+                        <div class="autor-avatar">P</div>
+                        <h3>Francesco Petrarca</h3>
+                        <span class="autor-epoca">1304 - 1374</span>
+                        <p>Padre del Humanismo y maestro del soneto. Su Cancionero, dedicado a Laura, influyó en toda la poesía lírica europea durante siglos.</p>
+                        <div class="autor-obras">
+                            <span>Cancionero</span>
+                            <span>Triunfos</span>
+                            <span>Secretum</span>
+                        </div>
+                    </div>
+                    <div class="autor-card">
+                        <div class="autor-avatar">W</div>
+                        <h3>William Shakespeare</h3>
+                        <span class="autor-epoca">1564 - 1616</span>
+                        <p>El Bardo de Avon, considerado el mayor escritor en lengua inglesa. Sus 37 obras de teatro y 154 sonetos exploran toda la gama de emociones humanas.</p>
+                        <div class="autor-obras">
+                            <span>Hamlet</span>
+                            <span>Romeo y Julieta</span>
+                            <span>Macbeth</span>
+                        </div>
+                    </div>
+                    <div class="autor-card">
+                        <div class="autor-avatar">C</div>
+                        <h3>Miguel de Cervantes</h3>
+                        <span class="autor-epoca">1547 - 1616</span>
+                        <p>Creador de la novela moderna. Don Quijote de la Mancha es una obra que trasciende géneros y épocas, parodiando los libros de caballerías mientras explora la naturaleza de la realidad.</p>
+                        <div class="autor-obras">
+                            <span>Don Quijote</span>
+                            <span>Novelas Ejemplares</span>
+                            <span>Los trabajos de Persiles</span>
+                        </div>
+                    </div>
+                    <div class="autor-card">
+                        <div class="autor-avatar">L</div>
+                        <h3>Lope de Vega</h3>
+                        <span class="autor-epoca">1562 - 1635</span>
+                        <p>El Fénix de los Ingenios, autor de más de 1.500 obras de teatro. Revolucionó el teatro español con su Arte nuevo de hacer comedias.</p>
+                        <div class="autor-obras">
+                            <span>Fuenteovejuna</span>
+                            <span>El perro del hortelano</span>
+                            <span>El caballero de Olmedo</span>
+                        </div>
+                    </div>
+                    <div class="autor-card">
+                        <div class="autor-avatar">G</div>
+                        <h3>Giovanni Boccaccio</h3>
+                        <span class="autor-epoca">1313 - 1375</span>
+                        <p>Humanista italiano y padre de la prosa italiana. Su Decamerón, colección de cien cuentos, influyó en toda la narrativa europea posterior.</p>
+                        <div class="autor-obras">
+                            <span>El Decamerón</span>
+                            <span>Filocolo</span>
+                            <span>Fiammetta</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nueva sección completa del Modernismo -->
+    <section class="seccion-literatura" id="modernismo">
+        <div class="literatura-hero">
+            <div class="literatura-hero-content">
+                <span class="literatura-subtitle">1900 - 1950</span>
+                <h1>Literatura Moderna</h1>
+                <p>La ruptura radical con las formas tradicionales y la exploración de nuevas técnicas narrativas.</p>
+            </div>
+            <div class="literatura-hero-image">
+                <img src="https://images.unsplash.com/photo-1516979187457-637abb4f9353?w=800&q=80" alt="Libros modernos">
+            </div>
+        </div>
+
+        <div class="literatura-contenido">
+            <div class="literatura-historia">
+                <h2>Orígenes e Historia</h2>
+                <p>La literatura moderna surgió como respuesta a las transformaciones radicales del siglo XX: la industrialización, las guerras mundiales, el psicoanálisis de Freud y la teoría de la relatividad de Einstein. Estas revoluciones científicas y sociales destruyeron las certezas del siglo XIX.</p>
+                <p>El <strong>Modernismo anglosajón</strong> (no confundir con el modernismo hispanoamericano de Rubén Darío) experimentó con la forma narrativa. El <em>flujo de conciencia</em>, técnica que intenta reproducir el pensamiento tal como ocurre en la mente, fue desarrollado magistralmente por James Joyce y Virginia Woolf.</p>
+                <p>Franz Kafka creó un universo literario único donde la lógica del sueño invade la realidad cotidiana. Sus obras exploran la alienación, la burocracia y la culpa existencial con una prosa aparentemente sencilla pero profundamente perturbadora.</p>
+                <p>Marcel Proust revolucionó la novela con <em>En busca del tiempo perdido</em>, una exploración monumental de la memoria y el tiempo que abarca más de 3.000 páginas. El famoso episodio de la magdalena estableció el concepto de memoria involuntaria en la literatura.</p>
+                
+                <h3>Técnicas Innovadoras</h3>
+                <ul class="generos-lista">
+                    <li><strong>Flujo de conciencia:</strong> Representación del pensamiento sin filtros lógicos</li>
+                    <li><strong>Fragmentación:</strong> Narrativas no lineales y múltiples perspectivas</li>
+                    <li><strong>Monólogo interior:</strong> Acceso directo a la psique del personaje</li>
+                    <li><strong>Simbolismo:</strong> Uso de imágenes y metáforas complejas</li>
+                    <li><strong>Intertextualidad:</strong> Referencias y alusiones a obras anteriores</li>
+                    <li><strong>Experimentación formal:</strong> Ruptura con la sintaxis y puntuación tradicionales</li>
+                </ul>
+            </div>
+
+            <div class="literatura-autores">
+                <h2>Autores Destacados</h2>
+                <div class="autores-grid">
+                    <div class="autor-card">
+                        <div class="autor-avatar">J</div>
+                        <h3>James Joyce</h3>
+                        <span class="autor-epoca">1882 - 1941</span>
+                        <p>Revolucionario irlandés que transformó la novela moderna. Ulises, su obra maestra, narra un día en Dublín usando todas las técnicas narrativas conocidas y muchas inventadas.</p>
+                        <div class="autor-obras">
+                            <span>Ulises</span>
+                            <span>Dublineses</span>
+                            <span>Retrato del artista adolescente</span>
+                        </div>
+                    </div>
+                    <div class="autor-card">
+                        <div class="autor-avatar">V</div>
+                        <h3>Virginia Woolf</h3>
+                        <span class="autor-epoca">1882 - 1941</span>
+                        <p>Pionera del feminismo literario y maestra del flujo de conciencia. Sus novelas exploran la subjetividad, el tiempo y la identidad con una prosa lírica incomparable.</p>
+                        <div class="autor-obras">
+                            <span>La señora Dalloway</span>
+                            <span>Al faro</span>
+                            <span>Orlando</span>
+                        </div>
+                    </div>
+                    <div class="autor-card">
+                        <div class="autor-avatar">F</div>
+                        <h3>Franz Kafka</h3>
+                        <span class="autor-epoca">1883 - 1924</span>
+                        <p>Visionario checo que creó el adjetivo "kafkiano". Sus obras exploran la alienación y el absurdo de la existencia moderna con una claridad aterradora.</p>
+                        <div class="autor-obras">
+                            <span>La metamorfosis</span>
+                            <span>El proceso</span>
+                            <span>El castillo</span>
+                        </div>
+                    </div>
+                    <div class="autor-card">
+                        <div class="autor-avatar">M</div>
+                        <h3>Marcel Proust</h3>
+                        <span class="autor-epoca">1871 - 1922</span>
+                        <p>Maestro francés de la memoria y el tiempo. Su monumental obra de siete volúmenes es una exploración sin precedentes de la conciencia y el recuerdo.</p>
+                        <div class="autor-obras">
+                            <span>En busca del tiempo perdido</span>
+                            <span>Por el camino de Swann</span>
+                            <span>El tiempo recobrado</span>
+                        </div>
+                    </div>
+                    <div class="autor-card">
+                        <div class="autor-avatar">T</div>
+                        <h3>T.S. Eliot</h3>
+                        <span class="autor-epoca">1888 - 1965</span>
+                        <p>Poeta y crítico anglo-americano, premio Nobel. La tierra baldía es el poema más influyente del siglo XX, símbolo de la desolación espiritual moderna.</p>
+                        <div class="autor-obras">
+                            <span>La tierra baldía</span>
+                            <span>Cuatro cuartetos</span>
+                            <span>La canción de amor de J. Alfred Prufrock</span>
+                        </div>
+                    </div>
+                    <div class="autor-card">
+                        <div class="autor-avatar">E</div>
+                        <h3>Ernest Hemingway</h3>
+                        <span class="autor-epoca">1899 - 1961</span>
+                        <p>Maestro de la prosa minimalista y premio Nobel. Su "teoría del iceberg" revolucionó la narrativa: lo no dicho es tan importante como lo escrito.</p>
+                        <div class="autor-obras">
+                            <span>El viejo y el mar</span>
+                            <span>Por quién doblan las campanas</span>
+                            <span>Fiesta</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nueva sección completa de Autores -->
+    <section class="seccion-autores" id="autores">
+        <div class="autores-hero">
+            <span class="autores-subtitle">Galería de inmortales</span>
+            <h1>Los Grandes Autores</h1>
+            <p>Mentes brillantes que moldearon el pensamiento de la humanidad a través de sus palabras.</p>
+        </div>
+
+        <div class="autores-filtros">
+            <button class="filtro-btn active" onclick="filtrarAutores('todos')">Todos</button>
+            <button class="filtro-btn" onclick="filtrarAutores('griega')">Literatura Griega</button>
+            <button class="filtro-btn" onclick="filtrarAutores('renacimiento')">Renacimiento</button>
+            <button class="filtro-btn" onclick="filtrarAutores('moderna')">Modernismo</button>
+        </div>
+
+        <div class="autores-galeria" id="autores-galeria">
+            <!-- Los autores se cargan dinámicamente con JavaScript -->
+        </div>
+    </section>
+
+    <!-- Obras Section -->
+    <section class="obras">
+        <div class="obras-header">
+            <span>Obras destacadas</span>
+            <h2>Textos que cambiaron<br><em>el curso de la historia</em></h2>
+        </div>
+        <div class="obras-grid">
+            <div class="obra-card">
+                <img class="obra-image" src="https://images.unsplash.com/photo-1473090826765-d54ac2fdc1eb?w=400&q=80" alt="La Ilíada">
+                <div class="obra-content">
+                    <span class="obra-epoca">Literatura Griega</span>
+                    <h3>La Ilíada</h3>
+                    <p class="obra-autor">Homero</p>
+                    <p>La épica fundacional de la literatura occidental, narrando la guerra de Troya y la cólera de Aquiles.</p>
+                </div>
+            </div>
+            <div class="obra-card">
+                <img class="obra-image" src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=400&q=80" alt="Don Quijote">
+                <div class="obra-content">
+                    <span class="obra-epoca">Renacimiento</span>
+                    <h3>Don Quijote de la Mancha</h3>
+                    <p class="obra-autor">Miguel de Cervantes</p>
+                    <p>La primera novela moderna, una sátira brillante sobre los ideales caballerescos y la naturaleza humana.</p>
+                </div>
+            </div>
+            <div class="obra-card">
+                <img class="obra-image" src="https://images.unsplash.com/photo-1516979187457-637abb4f9353?w=400&q=80" alt="Ulises">
+                <div class="obra-content">
+                    <span class="obra-epoca">Modernismo</span>
+                    <h3>Ulises</h3>
+                    <p class="obra-autor">James Joyce</p>
+                    <p>Una revolución narrativa que transformó la literatura del siglo XX con su flujo de conciencia.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h3>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25" />
+                    </svg>
+                    Letras Eternas
+                </h3>
+                <p>Un viaje a través de las grandes obras que han definido el pensamiento humano a lo largo de la historia.</p>
+            </div>
+            <!-- Enlaces del footer ahora funcionales -->
+            <div class="footer-links">
+                <h4>Épocas</h4>
+                <ul>
+                    <li><a href="#literatura-griega">Literatura Griega</a></li>
+                    <li><a href="#renacimiento">Renacimiento</a></li>
+                    <li><a href="#modernismo">Modernismo</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Recursos</h4>
+                <ul>
+                    <li><a href="#autores">Autores</a></li>
+                    <li><a href="#epocas">Épocas</a></li>
+                    <li><a href="#inicio">Inicio</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Navegación</h4>
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#epocas">Explorar</a></li>
+                    <li><a href="#autores">Autores</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 Letras Eternas. Un proyecto dedicado a la preservación del patrimonio literario.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
